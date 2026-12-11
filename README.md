@@ -24,7 +24,7 @@ No caso de sobrescrever os valores só para uma execução, sem editar o arquivo
 
 Em suma, a estrutura criada pelo `g4run.sh` pela primeira vez com um exemplo é a seguinte:
 
-~/work/
+~/work/\
 |- B1/ #cópia do exemplo \
 |---- B1-build/ #arquivos de compilação e executável
 
