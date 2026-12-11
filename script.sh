@@ -44,4 +44,4 @@ EXE=$(find . -maxdepth 1 -type f -executable ! -name "*.sh" ! -name "*.cmake" | 
 if [ -z "$EXE" ]; then echo "Executável não encontrado"; exit 1; fi
 "$EXE"
 EOF
-chmod +x ~/g4run.sh
+#chmod +x ~/g4run.sh
