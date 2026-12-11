@@ -20,7 +20,7 @@ No início do `g4run.sh` há 3 variáveis, ajuste para a sua máquina:
 `WORK`  -> pasta onde ficam as suas cópias e os builds (padrão: `"$HOME/work"`)\
 
 Para editar, digitar o comando: `nano g4run.sh`
-No caso de sobrescrever os valores só para uma execução, sem editar o arquivo:\ `WORK=$HOME/work_exemplo\ ./g4run.sh B5_exemplo`
+No caso de sobrescrever os valores só para uma execução, sem editar o arquivo: `WORK=$HOME/work_exemplo\ ./g4run.sh B5_exemplo`
 
 Em suma, a estrutura criada pelo `g4run.sh` pela primeira vez com um exemplo é a seguinte:
 
