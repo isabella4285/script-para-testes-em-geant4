@@ -9,7 +9,7 @@ Script em Bash que copia, configura, compila e executa um exemplo do Geant4 com 
 4. ambiente gráfico, se o exemplo abrir janela (Qt/OpenGL)
 
 **Instalação:**
-`git clone https://github.com//g4run.git`
+`git clone https://github.com/isabella4285/geant4-auto-build.git`
 `cd g4run`
 `chmod +x g4run.sh`
 
