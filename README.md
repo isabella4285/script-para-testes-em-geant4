@@ -9,23 +9,23 @@ Script em Bash que copia, configura, compila e executa um exemplo do Geant4 com 
 4. ambiente gráfico, se o exemplo abrir janela (Qt/OpenGL)
 
 **Instalação:**
-`git clone https://github.com/isabella4285/geant4-auto-build.git`
-`cd g4run`
+`git clone https://github.com/isabella4285/geant4-auto-build.git`\
+`cd g4run`\
 `chmod +x g4run.sh`
 
 **Configuração:**
 No início do `g4run.sh` há 3 variáveis, ajuste para a sua máquina:
-`G4SRC` -> pasta com os exemplos originais (padrão: `"$HOME/geant4/geant4-v11.3.2/examples"`)
-`G4INST` -> pasta onde o Geant4 está instalado (padrão: `"$HOME/geant4/geant4-v11.3.2-install"`)
-`WORK`  -> pasta onde ficam as suas cópias e os builds (padrão: `"$HOME/work"`)
+`G4SRC` -> pasta com os exemplos originais (padrão: `"$HOME/geant4/geant4-v11.3.2/examples"`)\
+`G4INST` -> pasta onde o Geant4 está instalado (padrão: `"$HOME/geant4/geant4-v11.3.2-install"`)\
+`WORK`  -> pasta onde ficam as suas cópias e os builds (padrão: `"$HOME/work"`)\
 
 Para editar, digitar o comando: `nano g4run.sh`
-No caso de sobrescrever os valores só para uma execução, sem editar o arquivo: `WORK=$HOME/work_exemplo ./g4run.sh B5_exemplo`
+No caso de sobrescrever os valores só para uma execução, sem editar o arquivo:\ `WORK=$HOME/work_exemplo\ ./g4run.sh B5_exemplo`
 
 Em suma, a estrutura criada pelo `g4run.sh` pela primeira vez com um exemplo é a seguinte:
 
 ~/work/
-|- B1/ #cópia do exemplo 
+|- B1/ #cópia do exemplo \
 |---- B1-build/ #arquivos de compilação e executável
 
 Os exemplos originais em `G4SRC` nunca são modificados.
