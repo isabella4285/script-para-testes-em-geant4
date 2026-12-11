@@ -1,1 +1,1 @@
-# script-para-testes-em-geant4
+# geant4-auto-build
